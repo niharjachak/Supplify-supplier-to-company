@@ -15,11 +15,13 @@ import java.util.UUID;
 public class WorkNote {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
-    UUID id;
+    private UUID id;
 
-    String text;
-    UUID userId;
-    String userType;
+    private String text;
+
+    private UUID userId;
+
+    private String userType;
 
 }
 

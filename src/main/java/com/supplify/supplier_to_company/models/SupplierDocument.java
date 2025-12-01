@@ -19,7 +19,7 @@ public class SupplierDocument {
     @GeneratedValue(strategy = GenerationType.AUTO)
     private UUID id;
 
-    @OneToOne
+    @ManyToOne
     private Supplier supplier;
 
     private  String documentType;
@@ -34,7 +34,10 @@ public class SupplierDocument {
 
     private LocalDateTime createdAt;
 
+    private LocalDateTime uploadedAt;
+
     private LocalDateTime updatedAt;
+
 
 
 
